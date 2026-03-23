@@ -1,0 +1,46 @@
+<mxfile host="ac.draw.io" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36" version="29.2.1">
+  <diagram id="xVkdoLxTXvE5F7fVybZC" name="Page-1">
+    <mxGraphModel dx="1639" dy="878" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="MgZNkGLp8GBAzeJw2Kvo-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;verticalAlign=top;fontStyle=1" value="Zone&lt;br&gt;Applicative" vertex="1">
+          <mxGeometry height="190" width="190" x="100" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="MgZNkGLp8GBAzeJw2Kvo-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Application&lt;div&gt;Source ou Cible&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="110" x="120" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="MgZNkGLp8GBAzeJw2Kvo-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="Cx App" vertex="1">
+          <mxGeometry height="90" width="60" x="230" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="MgZNkGLp8GBAzeJw2Kvo-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;fontStyle=1;strokeWidth=1;" value="Echange de données" vertex="1">
+          <mxGeometry height="70" width="140" x="290" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="MgZNkGLp8GBAzeJw2Kvo-26" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#fff2cc;strokeColor=#d6b656;align=left;verticalAlign=middle;" value="&lt;strong data-prosemirror-content-type=&quot;mark&quot; data-prosemirror-mark-name=&quot;strong&quot; style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Interface spécifique&lt;/strong&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&amp;nbsp;:&lt;br&gt;Adaptée à chaque application&lt;/span&gt;" vertex="1">
+          <mxGeometry height="80" width="175" x="70" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="MgZNkGLp8GBAzeJw2Kvo-27" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#fff2cc;strokeColor=#d6b656;align=left;" value="&lt;strong data-prosemirror-content-type=&quot;mark&quot; data-prosemirror-mark-name=&quot;strong&quot; style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Interface standardisée&amp;nbsp;&lt;/strong&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;:&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Commune à tous les flux&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="170" x="270" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="MgZNkGLp8GBAzeJw2Kvo-28" edge="1" parent="1" source="MgZNkGLp8GBAzeJw2Kvo-26" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="yO7LuHaQ2I7UejytkFb2-1" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-10" y="540" as="sourcePoint" />
+            <mxPoint x="220" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MgZNkGLp8GBAzeJw2Kvo-29" edge="1" parent="1" source="MgZNkGLp8GBAzeJw2Kvo-27" style="endArrow=classic;html=1;rounded=0;entryX=0.75;entryY=1;entryDx=0;entryDy=0;" target="yO7LuHaQ2I7UejytkFb2-2" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="200" y="547" as="sourcePoint" />
+            <mxPoint x="280" y="422" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yO7LuHaQ2I7UejytkFb2-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#000000;" value="" vertex="1">
+          <mxGeometry height="150" width="5" x="229" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="yO7LuHaQ2I7UejytkFb2-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#000000;" value="" vertex="1">
+          <mxGeometry height="150" width="5" x="288" y="240" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

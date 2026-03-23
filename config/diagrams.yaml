@@ -1,0 +1,172 @@
+# Diagram type registry — defines all supported diagram languages.
+#
+# This file ships as the built-in default. Run `confluence config` to copy it
+# to your config directory (~/.config/ktw-confluence/diagrams.yaml) where you
+# can customize it — add new Kroki types, change default formats, etc.
+#
+# Fields:
+#   language        — code fence language name (e.g., ```mermaid)
+#   source_ext      — default source file extension
+#   macro_available — true if a Confluence marketplace plugin exists
+#   macro_name      — default Confluence macro name (only when macro_available)
+#   default_format  — default image output format ("svg" or "png")
+#   formats         — all supported output formats
+#   kroki_type      — Kroki API diagram type (omit if same as language)
+#   aliases         — alternative code fence language names
+
+diagram_types:
+  # ── Marketplace plugin languages ──────────────────────────────────────────
+  - language: mermaid
+    source_ext: mmd
+    macro_available: false
+    macro_name: mermaid-cloud
+    default_format: svg
+    formats: [svg, png, pdf]
+
+  - language: plantuml
+    source_ext: puml
+    macro_available: false
+    macro_name: plantumlcloud
+    default_format: svg
+    formats: [svg, png, pdf, txt]
+
+  - language: drawio
+    source_ext: drawio
+    macro_available: true
+    macro_name: drawio
+    default_format: png
+    formats: [png, svg]
+
+  # ── Kroki-supported languages ─────────────────────────────────────────────
+  - language: blockdiag
+    source_ext: blockdiag
+    default_format: svg
+    formats: [svg, png, pdf]
+
+  - language: seqdiag
+    source_ext: seqdiag
+    default_format: svg
+    formats: [svg, png, pdf]
+
+  - language: actdiag
+    source_ext: actdiag
+    default_format: svg
+    formats: [svg, png, pdf]
+
+  - language: nwdiag
+    source_ext: nwdiag
+    default_format: svg
+    formats: [svg, png, pdf]
+
+  - language: packetdiag
+    source_ext: packetdiag
+    default_format: svg
+    formats: [svg, png, pdf]
+
+  - language: rackdiag
+    source_ext: rackdiag
+    default_format: svg
+    formats: [svg, png, pdf]
+
+  - language: bpmn
+    source_ext: bpmn
+    default_format: svg
+    formats: [svg]
+
+  - language: bytefield
+    source_ext: bytefield
+    default_format: svg
+    formats: [svg]
+
+  - language: c4
+    source_ext: c4puml
+    default_format: svg
+    formats: [svg, png, pdf]
+    kroki_type: c4plantuml
+
+  - language: d2
+    source_ext: d2
+    default_format: svg
+    formats: [svg, png, pdf]
+
+  - language: dbml
+    source_ext: dbml
+    default_format: svg
+    formats: [svg]
+
+  - language: ditaa
+    source_ext: ditaa
+    default_format: png
+    formats: [png, svg]
+
+  - language: erd
+    source_ext: erd
+    default_format: svg
+    formats: [svg, png, pdf]
+
+  - language: excalidraw
+    source_ext: excalidraw
+    default_format: svg
+    formats: [svg]
+
+  - language: graphviz
+    source_ext: dot
+    default_format: svg
+    formats: [svg, png, pdf]
+    aliases: [dot]
+
+  - language: nomnoml
+    source_ext: nomnoml
+    default_format: svg
+    formats: [svg]
+
+  - language: pikchr
+    source_ext: pikchr
+    default_format: svg
+    formats: [svg]
+
+  - language: structurizr
+    source_ext: dsl
+    default_format: svg
+    formats: [svg, png]
+
+  - language: svgbob
+    source_ext: svgbob
+    default_format: svg
+    formats: [svg]
+
+  - language: symbolator
+    source_ext: sym
+    default_format: svg
+    formats: [svg]
+
+  - language: tikz
+    source_ext: tikz
+    default_format: svg
+    formats: [svg, png, pdf]
+
+  - language: umlet
+    source_ext: uxf
+    default_format: svg
+    formats: [svg, png]
+
+  - language: vega
+    source_ext: vg.json
+    default_format: svg
+    formats: [svg, png, pdf]
+
+  - language: vega-lite
+    source_ext: vl.json
+    default_format: svg
+    formats: [svg, png, pdf]
+    kroki_type: vegalite
+
+  - language: wavedrom
+    source_ext: json
+    default_format: svg
+    formats: [svg]
+
+  - language: wireviz
+    source_ext: yml
+    default_format: svg
+    formats: [svg, png]

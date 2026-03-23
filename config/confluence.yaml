@@ -1,0 +1,8 @@
+domain: mousquetaires.atlassian.net
+path: /wiki/
+data_folder: ""
+space_key: AUP
+kroki:
+    url: https://kroki.io
+    default_format: svg
+    timeout: 30s
